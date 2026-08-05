@@ -1,0 +1,15 @@
+function showPage(page){
+
+let pages = document.querySelectorAll(".page");
+
+
+pages.forEach(function(item){
+
+item.classList.remove("active");
+
+});
+
+
+document.getElementById(page).classList.add("active");
+
+}
